@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="../RestaurantAPI.Test/RestaurantAPI.Test.csproj" Id="0e570ea7-905e-4d88-9335-beeaa3f61e58" />
   <Project Path="../Restaurants.Application/Restaurants.Application.csproj" />
   <Project Path="../Restaurants.Domain/Restaurants.Domain.csproj" />
   <Project Path="../Restaurants.Infrastructure/Restaurants.Infrastructure.csproj" />
