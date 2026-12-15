@@ -10,7 +10,7 @@ namespace Restaurant.API.Controllers
 {
     [Route("api/restaurants")]
     [ApiController]
-    [Authorize(Roles =Role.Admin)]
+   
     public class RestaurantsController(IRestaurantsService restaurantsService) : ControllerBase
     {
         [HttpGet]
